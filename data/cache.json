@@ -1,11 +1,11 @@
 {
-  "date": "03-12-2026",
+  "date": "04-12-2026",
   "prayers": {
     "Fajr": "04:39",
-    "Dhuhr": "12:11",
+    "Dhuhr": "12:12",
     "Asr": "15:38",
-    "Maghrib": "18:20",
-    "Isha": "19:35"
+    "Maghrib": "18:21",
+    "Isha": "19:36"
   },
   "source": "api",
   "method": 11
