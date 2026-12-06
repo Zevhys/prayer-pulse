@@ -6,12 +6,12 @@
 - **Today:** Sunday, 06-12-2026
 - **Now: Fajr**
 - **Next: Dhuhr at 12:13**
-- **Last updated:** 2026-12-06 04:53:49
+- **Last updated:** 2026-12-06 09:56:27
 
 ### Daily Prayer Window Tracker (Auto)
 | Prayer | Time | Status |
 |---|---|---|
-| Fajr | 04:39 - 06:00 | UPCOMING |
+| Fajr | 04:39 - 06:00 | CLOSED |
 | Dhuhr | 12:13 - 15:00 | UPCOMING |
 | Asr | 15:39 - 18:00 | UPCOMING |
 | Maghrib | 18:22 - 19:00 | UPCOMING |
