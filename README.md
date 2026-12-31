@@ -3,17 +3,17 @@
 
 - **City:** Banjarmasin, Indonesia
 - **Timezone:** Asia/Makassar (UTC+8)
-- **Today:** Thursday, 31-12-2026
-- **Now: Asr**
-- **Next: Maghrib at 18:34**
-- **Last updated:** 2026-12-31 16:43:26
+- **Today:** Friday, 01-01-2027
+- **Now: Isha**
+- **Next: Fajr at 04:51**
+- **Last updated:** 2027-01-01 00:46:46
 
 ### Daily Prayer Window Tracker (Auto)
 | Prayer | Time | Status |
 |---|---|---|
-| Fajr | 04:51 - 06:00 | CLOSED |
-| Dhuhr | 12:24 - 15:00 | CLOSED |
-| Asr | 15:51 - 18:00 | OPEN |
+| Fajr | 04:51 - 06:00 | UPCOMING |
+| Dhuhr | 12:25 - 15:00 | UPCOMING |
+| Asr | 15:51 - 18:00 | UPCOMING |
 | Maghrib | 18:34 - 19:00 | UPCOMING |
-| Isha | 19:49 - 23:00 | UPCOMING |
+| Isha | 19:50 - 23:00 | UPCOMING |
 <!-- SHOLAT_TRACKER_END -->
